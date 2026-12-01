@@ -1,0 +1,109 @@
+
+:root {
+    --navy: #071b35;
+    --gold: #d6a441;
+    --pale: #f4f6f8;
+}
+
+body {
+    background: #e9edf2;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: var(--navy);
+    color: #fff;
+    padding: 34px 18px !important;
+}
+
+header h1 {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+header p {
+    margin-bottom: 8px;
+}
+
+/* Student photograph */
+.student-photo {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #fff;
+    margin: auto;
+}
+
+/* Personal details */
+h2 {
+    color: var(--navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+main p {
+    margin-bottom: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+    border: 0;
+    font-weight: 700;
+}
+
+.btn-primary:hover {
+    background: var(--navy);
+    color: #fff;
+}
+
+/* Website link cards */
+.link-card {
+    background: var(--navy);
+    color: #fff;
+    padding: 25px;
+    min-height: 175px;
+    border-radius: 8px;
+}
+
+.link-card h3 {
+    color: var(--gold);
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.link-card a {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.link-card a:hover {
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background: var(--navy);
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+    .student-photo {
+        height: 250px;
+    }
+
+    header {
+        padding: 26px 12px !important;
+    }
+}

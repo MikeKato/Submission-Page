@@ -1,0 +1,1 @@
+const photos=["images/photo1.jpg","images/photo2.jpg"];let currentPhoto=0;function changePhoto(direction){currentPhoto=(currentPhoto+direction+photos.length)%photos.length;document.getElementById("studentPhoto").src=photos[currentPhoto];}
